@@ -11,7 +11,7 @@ export const CartaDesktop: React.FC = () => {
                     <div className="carousel-item active">
                         <div className="prueva-carousel">
                             <img src="../src/img/menu-1.jpg" className="img-carousel" alt="..." />
-                            <img src="../img/menu-2.jpg" className="img-carousel" alt="..." />
+                            <img src="../srcimg/menu-2.jpg" className="img-carousel" alt="..." />
                             <img src="../img/menu-3.jpg" className="img-carousel" alt="..." />
                             <img src="../img/menu-4.jpg" className="img-carousel" alt="..." />
                             
