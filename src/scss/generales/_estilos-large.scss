@@ -1,0 +1,31 @@
+
+.carta-carousel-large{
+    height: calc(100% - 15%);
+    .carousel-large{
+        height: 100%;
+
+        .carousel-inner-large{
+            height: 100%;
+        }
+    }
+}
+
+.carousel-item{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+     .prueva-carousel{
+        height: 100%;
+        width: 100% !important;
+        position: relative;
+        display: flex;
+        justify-content: center;
+    
+        .img-carousel{
+           width: 50px;
+        }
+     }
+
+}
