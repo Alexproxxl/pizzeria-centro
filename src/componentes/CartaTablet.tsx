@@ -8,17 +8,17 @@ export const CartaTablet: React.FC = () => {
 
                     <div className="carousel-item active">
                         <div className='prueva-carousel'>
-                            <img src="../src/img/menu-1.jpg" className="img-carousel" alt="..." />
-                            <img src="../src/img/menu-2.jpg" className="img-carousel" alt="..." />
-                            <img src="../src/img/menu-3.jpg" className="img-carousel" alt="..." />
+                            <img src="img/menu-1.jpg" className="img-carousel" alt="..." />
+                            <img src="img/menu-2.jpg" className="img-carousel" alt="..." />
+                            <img src="img/menu-3.jpg" className="img-carousel" alt="..." />
                         </div>
                     </div>
 
                     <div className="carousel-item">
                         <div className="prueva-carousel">
-                            <img src="../src/img/menu-4.jpg" className="img-carousel" alt="..." />
-                            <img src="../src/img/menu-5.jpg" className="img-carousel" alt="..." />
-                            <img src="../src/img/menu-6.jpg" className="img-carousel" alt="..." />
+                            <img src="img/menu-4.jpg" className="img-carousel" alt="..." />
+                            <img src="img/menu-5.jpg" className="img-carousel" alt="..." />
+                            <img src="img/menu-6.jpg" className="img-carousel" alt="..." />
                         </div>
                     </div>
                 </div>

@@ -4,7 +4,7 @@ export const Header: React.FC = () => {
 
         <div className="cabezal">
             <div className="img-container">
-            <img src="../src/img/logo-pizzeria.jpg"/>
+            <img src="img/logo-pizzeria.jpg"/>
             </div>
         </div>
     )
